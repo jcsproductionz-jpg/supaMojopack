@@ -8,6 +8,14 @@ Analog Console Color & Saturation Bundle for Akai MPC Standalone
 
 Bring analog-inspired warmth, punch, harmonic richness, and musical character directly into your MPC production workflow.
 
+Tested on Akai MPC X SE and MPC Key 37 G2.
+
+Watch the demo
+
+See the overview on YouTube:
+
+
+
 SUPA MOJO PACK by Supa Clean Audio combines two powerful console-coloration processors in one bundle.
 
 Whether you're looking for instant analog flavor on individual tracks or detailed saturation, tone shaping, and stereo enhancement on your mix bus, SUPA MOJO PACK has you covered.
