@@ -16,6 +16,20 @@ See the overview on YouTube:
 
 https://youtu.be/yUSDIjh_Wks
 
+🆕 WHAT'S NEW IN v1.1.0?
+
+This release focuses on MPC integration, compatibility and workflow improvements.
+
+✅ Rebuilt with inMusic MPC Plugin Builder SDK v1.2
+✅ Updated MPC 3.11 compatibility target
+✅ Improved preset switching and parameter-refresh handling
+✅ Improved Q-Link focus boundaries
+✅ New MPC Sample knob and SHIFT assignments
+✅ Saved-project parameter compatibility retained
+✅ Updated ARM32 and ARM64 builds
+✅ Original sound processing preserved
+✅ All 136 factory presets retained
+
 
 
 
